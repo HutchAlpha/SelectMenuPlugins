@@ -33,7 +33,7 @@ npm run dev
 D'abbord pour que le selecteurs fonctionne correctement, il faudra définir les donnée qui devront être affiché dans le selecteur
 
 ```
- const donneeSelecteur = [
+const donneeSelecteur = [
     'donnee0', 
     'donnee1', 
     'donnee2', 
