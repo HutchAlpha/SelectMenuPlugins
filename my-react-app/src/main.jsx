@@ -4,6 +4,8 @@ import SelectMenuPlugins from './SelectMenuPlugins.jsx'
 
 createRoot(document.getElementById('root')).render(
   <StrictMode>
-    <SelectMenuPlugins />
+    <SelectMenuPlugins 
+      onChange={(valeurChoisie) => console.log('Option sélectionnée :', valeurChoisie)} 
+    />
   </StrictMode>,
 )

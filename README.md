@@ -28,6 +28,19 @@ cd my-react-app
 npm run dev
 ```
 
+# Compilation du plugin
+
+```bash
+npm run build
+```
+
+# Se connecter a NPM + Publier
+
+```bash
+npm login
+npm publish --access public
+```
+
 ## Maintenant comment utiliser la logique du selecteur ?
 
 D'abbord pour que le selecteurs fonctionne correctement, il faudra définir les donnée qui devront être affiché dans le selecteur
