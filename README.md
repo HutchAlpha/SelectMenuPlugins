@@ -13,18 +13,37 @@ voici comment l'utiliser sur votre projet, instaler le via npm : '
 npm install select-menu-plugin-par-hutch
 ```
 
+# Update le plugin
+```bash
+npm install select-menu-plugin-par-hutch@latest
+```
 
 ## Maintenant comment utiliser la logique du selecteur ?
 
-D'abbord pour que le selecteurs fonctionne correctement, il faudra définir les donnée qui devront être affiché dans le selecteur
+Dans votre projet, insérez cet extrait de code et modifiez-le à votre guise :
 
-```
-const donneeSelecteur = [
-    'donnee0', 
-    'donnee1', 
-    'donnee2', 
-    'donnee3'
-];
+```jsx
+import { SelectMenuPlugins } from 'select-menu-plugin-par-hutch';
+import 'select-menu-plugin-par-hutch/style.css'; // Le CSS est pas obligatoire ! 
+
+function App() {
+  const donneeSelecteur = ['donnee0', 'donnee1', 'donnee2', 'donnee3']; // Donnée Mock , a modifier en fonction de vos besoins
+
+  const handleSelect = (valeurChoisie) => {
+    console.log('Option sélectionnée :', valeurChoisie);
+  };
+
+  return (
+      <SelectMenuPlugins
+        className = ''
+        options={donneeSelecteur}
+        placeholder="Sélectionner une option"
+        onChange={handleSelect}
+      />
+  );
+}
+
+export default App;
 ```
 
 

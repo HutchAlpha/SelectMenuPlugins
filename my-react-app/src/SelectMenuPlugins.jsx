@@ -3,6 +3,7 @@ import { useState } from 'react';
 import './style.scss';
 
 function SelectMenuPlugins({ 
+  className = '',
   options = ['ananas', 'pomme', 'fraise', 'poire'], 
   placeholder = 'Sélectionner',
   onChange 
@@ -19,7 +20,7 @@ function SelectMenuPlugins({
   };
 
   return (
-    <section className="SelectMenuPlugins">
+    <section className={`SelectMenuPlugins ${className}`}>
       <button 
         type="button"
         className="SelectMenuPlugins__selecteur" 

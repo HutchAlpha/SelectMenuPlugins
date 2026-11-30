@@ -1,12 +1,14 @@
 {
   "name": "select-menu-plugin-par-hutch",
-  "version": "1.6.7",
+  "version": "1.0.0",
   "type": "module",
   "files": ["dist"],
+  "types": "./dist/index.d.ts",
   "main": "./dist/select-menu-plugin.umd.cjs",
   "module": "./dist/select-menu-plugin.js",
   "exports": {
     ".": {
+      "types": "./dist/index.d.ts",
       "import": "./dist/select-menu-plugin.js",
       "require": "./dist/select-menu-plugin.umd.cjs"
     },
